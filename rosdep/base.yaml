@@ -8409,7 +8409,7 @@ libzip-dev:
   fedora: [libzip-devel]
   gentoo: [dev-libs/libzip]
   nixos: [libzip]
-  openembedded: [libzip@meta-oe]
+  openembedded: [libzip@openembedded-core]
   rhel: [libzip-devel]
   ubuntu: [libzip-dev]
 libzmq3-dev:
